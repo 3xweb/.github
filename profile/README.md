@@ -10,14 +10,11 @@ Criamos e evoluímos software para empresas. No **desenvolvimento contínuo por 
 
 [Site oficial](https://www.3xweb.com.br/) · [Fale com a 3X Web](https://www.3xweb.com.br/contato)
 
-## Plugins Strapi no npm
+## Plugins Strapi
 
 | Pacote | O que faz |
 | --- | --- |
 | [**Owner Permissions**](https://www.npmjs.com/package/@3xweb/strapi-plugin-owner-permissions) | Permissões de acesso por proprietário do registro. |
 | [**Firebase Push**](https://www.npmjs.com/package/@3xweb/strapi-plugin-firebase-push) | Notificações push via Firebase Cloud Messaging. |
 | [**Email Provider Resend**](https://www.npmjs.com/package/@3xweb/strapi-provider-email-resend) | Envio de e-mails do Strapi pelo Resend. |
-
-## Plugin em preparação
-
-[**Content Manager Sidebar**](https://github.com/3xweb/strapi-plugin-content-manager-sidebar) permite criar grupos e reordenar tipos de conteúdo na barra lateral nativa do Strapi. O código e a documentação já estão no GitHub. A versão 0.1.0 aguarda aprovação no npm.
+| [**Content Manager Sidebar**](https://github.com/3xweb/strapi-plugin-content-manager-sidebar) | Grupos personalizados e reordenação de tipos de conteúdo na barra lateral nativa. |
