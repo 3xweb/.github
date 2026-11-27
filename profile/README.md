@@ -12,13 +12,11 @@ Criamos e evoluímos software para empresas. No **desenvolvimento contínuo por 
 
 ## Plugins Strapi no npm
 
-| Pacote | O que faz | Downloads mensais |
-| --- | --- | --- |
-| [**Owner Permissions**](https://www.npmjs.com/package/@3xweb/strapi-plugin-owner-permissions) | Permissões de acesso por proprietário do registro. | 412 |
-| [**Firebase Push**](https://www.npmjs.com/package/@3xweb/strapi-plugin-firebase-push) | Notificações push via Firebase Cloud Messaging. | 396 |
-| [**Email Provider Resend**](https://www.npmjs.com/package/@3xweb/strapi-provider-email-resend) | Envio de e-mails do Strapi pelo Resend. | 276 |
-
-Dados do npm de 27 de outubro a 25 de novembro de 2026.
+| Pacote | O que faz |
+| --- | --- |
+| [**Owner Permissions**](https://www.npmjs.com/package/@3xweb/strapi-plugin-owner-permissions) | Permissões de acesso por proprietário do registro. |
+| [**Firebase Push**](https://www.npmjs.com/package/@3xweb/strapi-plugin-firebase-push) | Notificações push via Firebase Cloud Messaging. |
+| [**Email Provider Resend**](https://www.npmjs.com/package/@3xweb/strapi-provider-email-resend) | Envio de e-mails do Strapi pelo Resend. |
 
 ## Plugin em preparação
 
