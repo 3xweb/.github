@@ -19,3 +19,7 @@ Criamos e evoluímos software para empresas. No **desenvolvimento contínuo por 
 | [**Email Provider Resend**](https://www.npmjs.com/package/@3xweb/strapi-provider-email-resend) | Envio de e-mails do Strapi pelo Resend. | 276 |
 
 Dados do npm de 27 de outubro a 25 de novembro de 2026.
+
+## Plugin em preparação
+
+[**Content Manager Sidebar**](https://github.com/3xweb/strapi-plugin-content-manager-sidebar) permite criar grupos e reordenar tipos de conteúdo na barra lateral nativa do Strapi. O código e a documentação já estão no GitHub. A versão 0.1.0 aguarda aprovação no npm.
